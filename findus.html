@@ -1,0 +1,144 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>Find Us - Hot Beans Web</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+/* BODY */
+body {
+    background-color: #2A1F19;
+    color: #F1EAD7;
+}
+
+/* HAMBURGER */
+.menu-btn {
+    position: fixed;
+    top: 20px;
+    left: 20px;
+    font-size: 28px;
+    cursor: pointer;
+    z-index: 1000;
+}
+
+/* SIDEBAR */
+.sidebar {
+    position: fixed;
+    left: -250px;
+    top: 0;
+    width: 250px;
+    height: 100%;
+    background-color: #3B2A22;
+    padding-top: 60px;
+    transition: 0.3s;
+}
+.sidebar a {
+    display: block;
+    padding: 15px 25px;
+    text-decoration: none;
+    color: #F1EAD7;
+    transition: 0.3s;
+}
+.sidebar a:hover {
+    background-color: #84593E;
+}
+.sidebar.active {
+    left: 0;
+}
+
+/* HERO */
+.hero {
+    height: 50vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 20px;
+}
+.hero h1 {
+    font-size: 50px;
+    margin-bottom: 10px;
+}
+.hero p {
+    max-width: 500px;
+    color: #D6A77A;
+}
+
+/* CONTACT SECTION */
+.contact {
+    background-color: #3B2A22;
+    padding: 60px 20px;
+    text-align: center;
+}
+.contact h2 {
+    margin-bottom: 20px;
+    color: #D6A77A;
+}
+.contact p {
+    margin: 10px 0;
+}
+
+/* MAP */
+.map {
+    margin-top: 30px;
+}
+.map iframe {
+    width: 90%;
+    height: 350px;
+    border: none;
+    border-radius: 10px;
+}
+</style>
+</head>
+
+<body>
+
+<!-- HAMBURGER -->
+<div class="menu-btn" onclick="toggleMenu()">☰</div>
+
+<!-- SIDEBAR -->
+<div class="sidebar" id="sidebar">
+    <a href="index.html">Home</a>
+    <a href="apply.html">Work With Us</a>
+    <a href="employees.html">Our Team</a>
+    <a href="careers and courses 2.html">Careers</a>
+    <a href="findus.html">Find Us</a>
+</div>
+
+<!-- HERO SECTION -->
+<section class="hero">
+    <h1>Find Us</h1>
+    <p>Come visit Hot Beans Web at our office. We’d love to meet you in person!</p>
+</section>
+
+<!-- CONTACT & MAP SECTION -->
+<section class="contact">
+    <h2>Our Location</h2>
+    <p>📍 123 Hall Ln, Litton, Buxton SK17 8QQ</p>
+    <p>📞 01920 254422</p>
+    <p>✉️ hotbeansdevelopers@gmail.com</p>
+    <p>🕒 Sunday: Closed | Mon–Fri: 7am–7pm | Sat: 9am–3pm</p>
+
+    <div class="map">
+        <iframe 
+        src="https://www.google.com/maps?q=123+Hall+Ln,+Litton,+Buxton&output=embed">
+        </iframe>
+    </div>
+</section>
+
+<script>
+function toggleMenu() {
+    document.getElementById("sidebar").classList.toggle("active");
+}
+</script>
+
+</body>
+</html>

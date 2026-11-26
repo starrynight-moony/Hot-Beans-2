@@ -1,0 +1,142 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>Hot Beans Web Application Form</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+<style>
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #2A1F19;
+    color: #F1EAD7;
+    margin: 0;
+    padding: 0;
+}
+
+.container {
+    max-width: 700px;
+    margin: 50px auto;
+    background-color: #3B2A22;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.5);
+}
+
+h2 {
+    text-align: center;
+    color: #D6A77A;
+    margin-bottom: 25px;
+}
+
+label {
+    display: block;
+    font-weight: 500;
+    margin-top: 15px;
+    margin-bottom: 5px;
+}
+
+input, select, textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #D6A77A;
+    border-radius: 6px;
+    background-color: #2A1F19;
+    color: #F1EAD7;
+}
+
+input::placeholder, textarea::placeholder {
+    color: #D6A77A;
+}
+
+.checkbox-group input {
+    width: auto;
+    margin-right: 8px;
+}
+
+button {
+    margin-top: 25px;
+    padding: 12px;
+    width: 100%;
+    background-color: #D6A77A;
+    color: #2A1F19;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    opacity: 0.85;
+}
+
+textarea {
+    resize: vertical;
+}
+
+.checkbox-group {
+    margin-top: 5px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+<form action="submit.html" method="post" enctype="multipart/form-data">
+<h2>Hot Beans Web Application Form</h2>
+
+<label>Full Name</label>
+<input type="text" name="fullname" placeholder="As on your passport" required>
+
+<label>Email</label>
+<input type="email" name="email" placeholder="you@example.com" required>
+
+<label>Phone (+44 format)</label>
+<input type="tel" name="phone" placeholder="+447XXXXXXXXX" required>
+
+<label>Upload Portfolio (PDF, JPG, PNG, Max 100MB)</label>
+<input type="file" name="portfolio_file" accept=".pdf,.jpg,.png,.zip">
+
+<label>Portfolio Link</label>
+<input type="url" name="portfolio_link" placeholder="https://">
+
+<label>Experience Level</label>
+<select name="experience" required>
+    <option value="">-- Select --</option>
+    <option>Beginner (Recently completed training/course)</option>
+    <option>Junior Developer</option>
+    <option>Intermediate Developer</option>
+    <option>Advanced Developer</option>
+    <option>Self-taught Developer</option>
+</select>
+
+<label>Upload CV (PDF or Word, Max 100MB)</label>
+<input type="file" name="cv" accept=".pdf,.doc,.docx" required>
+
+<label>Skills/Technologies</label>
+<div class="checkbox-group">
+    <input type="checkbox" name="skills[]" value="Java"> Java
+    <input type="checkbox" name="skills[]" value="HTML"> HTML
+    <input type="checkbox" name="skills[]" value="CSS"> CSS
+    <input type="checkbox" name="skills[]" value="JavaScript"> JavaScript
+    <input type="checkbox" name="skills[]" value="MySQL"> MySQL
+    <input type="checkbox" name="skills[]" value="WordPress"> WordPress
+</div>
+
+<label>Why would you like to work at Hot Beans Web?</label>
+<textarea name="motivation" rows="4" placeholder="Your answer..." required></textarea>
+
+<label>Main Language Spoken</label>
+<input type="text" name="languages" placeholder="e.g., English">
+
+<label>Salary Expectations (£)</label>
+<input type="number" name="salary" placeholder="Optional">
+
+<button type="submit">Submit Application</button>
+</form>
+</div>
+
+</body>
+</html>
